@@ -1,0 +1,62 @@
+{
+  "name": "@monadic-showcase/monadic-components",
+  "version": "1.0.0",
+  "description": "Monadic React components using fp-ts — OptionComponent, EitherComponent, TaskEitherComponent",
+  "author": "React Hooks Monadic Showcase",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "fp-ts",
+    "functional-programming",
+    "monad",
+    "option",
+    "either",
+    "task-either",
+    "typescript",
+    "pipe",
+    "flow"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "fp-ts": "^2.16.9"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/react-hooks-monadic-showcase"
+  }
+}

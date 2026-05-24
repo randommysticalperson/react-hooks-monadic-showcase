@@ -1,0 +1,60 @@
+{
+  "name": "@monadic-showcase/immutable-components",
+  "version": "1.0.0",
+  "description": "Immutable React components built with Immutable.js — ImmutableList<T> and ImmutableQueue<T>",
+  "author": "React Hooks Monadic Showcase",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "immutable",
+    "immutable.js",
+    "components",
+    "list",
+    "queue",
+    "typescript",
+    "persistent-data-structures"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "dependencies": {
+    "immutable": "^5.1.5"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/react-hooks-monadic-showcase"
+  }
+}

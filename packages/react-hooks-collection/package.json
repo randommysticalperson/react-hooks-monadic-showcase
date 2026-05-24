@@ -1,0 +1,59 @@
+{
+  "name": "@monadic-showcase/react-hooks-collection",
+  "version": "1.0.0",
+  "description": "Curated collection of typed React hooks — debounce, localStorage, windowSize, hover, toggle, mediaQuery, async, clickOutside",
+  "author": "React Hooks Monadic Showcase",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "hooks",
+    "custom-hooks",
+    "typescript",
+    "useDebounce",
+    "useLocalStorage",
+    "useWindowSize",
+    "useHover",
+    "useToggle",
+    "useMediaQuery",
+    "useAsync",
+    "useClickOutside"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/react-hooks-monadic-showcase"
+  }
+}
